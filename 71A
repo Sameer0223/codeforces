@@ -1,0 +1,21 @@
+import java.util.Scanner;
+
+public class Main{
+    public static void main(String[] args) {
+        Scanner s = new Scanner(System.in);
+        int t = s.nextInt();
+
+        while(t-->0){
+            String word = s.next();
+            int len = word.length();
+            if(len>10){
+
+                System.out.println(""+word.charAt(0)+(len-2)+word.charAt(len-1));
+            }else{
+                System.out.println(word);
+            }
+
+        }
+        
+    }
+}
